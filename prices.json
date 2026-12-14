@@ -1,14 +1,14 @@
 {
  "city": "Istanbul",
- "asof": "2026-12-14",
+ "asof": "2026-12-15",
  "cur": {
-  "benzin": 74.66,
-  "motorin": 85.73,
+  "benzin": 74.79,
+  "motorin": 85.83,
   "lpg": null
  },
  "prev": {
-  "d": "2026-12-10",
-  "benzin": 72.59,
+  "d": "2026-12-14",
+  "benzin": 74.66,
   "motorin": 85.73,
   "lpg": null
  },

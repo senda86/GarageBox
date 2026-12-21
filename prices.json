@@ -1,15 +1,15 @@
 {
  "city": "Istanbul",
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "cur": {
-  "benzin": 74.79,
-  "motorin": 85.83,
+  "benzin": 74.89,
+  "motorin": 89.07,
   "lpg": null
  },
  "prev": {
-  "d": "2026-12-14",
-  "benzin": 74.66,
-  "motorin": 85.73,
+  "d": "2026-12-21",
+  "benzin": 74.79,
+  "motorin": 85.83,
   "lpg": null
  },
  "src": "https://www.opet.com.tr/akaryakit-fiyatlari"
